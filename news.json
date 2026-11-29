@@ -1,9 +1,25 @@
 {
-  "date": "2026年11月28日（土）",
-  "updated_at": "2026-11-28T13:02:26.248247+09:00",
+  "date": "2026年11月29日（日）",
+  "updated_at": "2026-11-29T12:07:27.260106+09:00",
   "articles": [
     {
       "number": 1,
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "乱舞に向け水路清掃　辰野ほたる童謡公園",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6944",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 2,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "伊那北駅前、収穫祭にぎわう　上農生多彩な企画",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6943",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 3,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
@@ -11,7 +27,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 2,
+      "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "地元２社の技術に触れる　南箕輪小でものづくり学ぶ特別授業",
@@ -19,15 +35,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 3,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "企業・食・音楽、飯島の魅力発信　29日博覧会",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6932",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 4,
+      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "旧竹村家住宅の特色や歴史学ぶ　駒ケ根市立博物館",
@@ -35,7 +43,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 5,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "仮装楽しげ、思い思いに　飯島で米俵マラソン",
@@ -43,7 +51,15 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
+      "number": 7,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "原村入区、入会”ウェルカム”　加入促進へ「宣言」",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6947",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "ボージョレ・ヌーボー奥深い風味　諏訪で楽しむ会",
@@ -51,35 +67,19 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "諏訪市長選　伊藤氏が出馬表明",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6934",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 8,
+      "number": 9,
       "tag": "tourism",
       "tag_label": "🌿観光",
-      "title": "茅野の「デイサービス日々」　併設カフェオープン",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6933",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 9,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "２７年大会は６月２７日　スワコエイトピークスミドルトライアスロン",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6940",
+      "title": "統合見据え合同花火　岡谷南、岡谷東高",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6887",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "海戸遺跡の土器９０年ぶり里帰り　記念し書籍発刊",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6939",
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "本見立ての薙鎌心込め製作　山田金山講薙鎌の会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6946",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
