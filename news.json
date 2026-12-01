@@ -1,6 +1,6 @@
 {
-  "date": "2026年11月30日（月）",
-  "updated_at": "2026-11-30T12:36:12.058820+09:00",
+  "date": "2026年12月1日（火）",
+  "updated_at": "2026-12-01T20:01:23.531800+09:00",
   "articles": [
     {
       "number": 1,
@@ -20,30 +20,22 @@
     },
     {
       "number": 3,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "乱舞に向け水路清掃　辰野ほたる童謡公園",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6944",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "伊那で来年３月「井月俳句大会」　事前投句受け付け",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6958",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "伊那北駅前、収穫祭にぎわう　上農生多彩な企画",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6943",
+      "title": "新聞から世界に触れる　南箕輪中でＮＩＥ公開授業",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6955",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 5,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6941",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "旧竹村家住宅の特色や歴史学ぶ　駒ケ根市立博物館",
@@ -51,11 +43,19 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "仮装楽しげ、思い思いに　飯島で米俵マラソン",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6907",
+      "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6941",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 7,
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "山々冬の装い　富士見から望む八ケ岳",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6959",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -76,10 +76,10 @@
     },
     {
       "number": 10,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "原村入区、入会”ウェルカム”　加入促進へ「宣言」",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6947",
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "車山湿原の木道整備完了　既存３０メートル区間更新",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6957",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
