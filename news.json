@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月1日（火）",
-  "updated_at": "2026-12-01T20:01:23.531800+09:00",
+  "date": "2026年12月3日（木）",
+  "updated_at": "2026-12-03T02:39:45.506435+09:00",
   "articles": [
     {
       "number": 1,
@@ -14,12 +14,20 @@
       "number": 2,
       "tag": "tourism",
       "tag_label": "🌿観光",
+      "title": "伊那・塩見岳へ向かう登山道　塩川ルート復興へ",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6962",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 3,
+      "tag": "tourism",
+      "tag_label": "🌿観光",
       "title": "陣馬形山駆ける、初のトレラン　中川で大会",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=6950",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 3,
+      "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "伊那で来年３月「井月俳句大会」　事前投句受け付け",
@@ -27,7 +35,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 4,
+      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "新聞から世界に触れる　南箕輪中でＮＩＥ公開授業",
@@ -35,7 +43,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 5,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "旧竹村家住宅の特色や歴史学ぶ　駒ケ根市立博物館",
@@ -43,7 +51,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
+      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
@@ -51,35 +59,27 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "山々冬の装い　富士見から望む八ケ岳",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6959",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
       "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "茅野市長選　現職今井氏、３選出馬へ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6952",
+      "title": "茅野市永明中　ユネスコスクールに認定",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6965",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "孫監督講師に映画作り学ぶ　諏訪圏ＦＣが中高生ＷＳ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6951",
+      "title": "諏訪市長選　金子氏４選出馬表明",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6964",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "tourism",
       "tag_label": "🌿観光",
-      "title": "車山湿原の木道整備完了　既存３０メートル区間更新",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6957",
+      "title": "山々冬の装い　富士見から望む八ケ岳",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6959",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
