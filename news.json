@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月3日（木）",
-  "updated_at": "2026-12-03T02:39:45.506435+09:00",
+  "date": "2026年12月4日（金）",
+  "updated_at": "2026-12-04T06:39:03.125836+09:00",
   "articles": [
     {
       "number": 1,
@@ -30,32 +30,32 @@
       "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "伊那で来年３月「井月俳句大会」　事前投句受け付け",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6958",
+      "title": "演劇「鬼ケ島」稽古に熱　南箕輪で５日公演",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6968",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "新聞から世界に触れる　南箕輪中でＮＩＥ公開授業",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6955",
+      "title": "地元産リンゴでワイン仕込み　飯島のワイナリー",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6967",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "旧竹村家住宅の特色や歴史学ぶ　駒ケ根市立博物館",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6920",
+      "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6941",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6941",
+      "title": "沈鐘伝説の朗読劇５日初上演　岡谷堅香子の会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6970",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -76,10 +76,10 @@
     },
     {
       "number": 10,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "山々冬の装い　富士見から望む八ケ岳",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6959",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "かりんちゃんバス　運行停止路線復活へ実証運行検討",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6971",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
