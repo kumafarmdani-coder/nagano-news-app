@@ -1,6 +1,6 @@
 {
   "date": "2026年12月4日（金）",
-  "updated_at": "2026-12-04T06:39:03.125836+09:00",
+  "updated_at": "2026-12-04T20:08:05.166963+09:00",
   "articles": [
     {
       "number": 1,
@@ -14,20 +14,28 @@
       "number": 2,
       "tag": "tourism",
       "tag_label": "🌿観光",
-      "title": "伊那・塩見岳へ向かう登山道　塩川ルート復興へ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6962",
+      "title": "陣馬形山駆ける、初のトレラン　中川で大会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6950",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 3,
       "tag": "tourism",
       "tag_label": "🌿観光",
-      "title": "陣馬形山駆ける、初のトレラン　中川で大会",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6950",
+      "title": "伊那・塩見岳へ向かう登山道　塩川ルート復興へ",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6962",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 4,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "年内で活動に区切り　駒ケ根「トカルパのひかり」",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6974",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "演劇「鬼ケ島」稽古に熱　南箕輪で５日公演",
@@ -35,7 +43,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 5,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "地元産リンゴでワイン仕込み　飯島のワイナリー",
@@ -43,7 +51,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
+      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
@@ -51,7 +59,15 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
+      "number": 8,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "茅野市長選　現職今井氏、３選出馬表明",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6976",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "沈鐘伝説の朗読劇５日初上演　岡谷堅香子の会",
@@ -59,27 +75,11 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 8,
+      "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "茅野市永明中　ユネスコスクールに認定",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=6965",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 9,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "諏訪市長選　金子氏４選出馬表明",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6964",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 10,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "かりんちゃんバス　運行停止路線復活へ実証運行検討",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6971",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
