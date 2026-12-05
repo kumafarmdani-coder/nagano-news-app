@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月4日（金）",
-  "updated_at": "2026-12-04T20:08:05.166963+09:00",
+  "date": "2026年12月5日（土）",
+  "updated_at": "2026-12-05T12:42:41.001248+09:00",
   "articles": [
     {
       "number": 1,
@@ -30,28 +30,20 @@
       "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "年内で活動に区切り　駒ケ根「トカルパのひかり」",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6974",
+      "title": "来年３月まで週２日休館に　宮田村のこまゆき荘",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6981",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "演劇「鬼ケ島」稽古に熱　南箕輪で５日公演",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6968",
+      "title": "年内で活動に区切り　駒ケ根「トカルパのひかり」",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6974",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 6,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "地元産リンゴでワイン仕込み　飯島のワイナリー",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6967",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
@@ -59,7 +51,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 8,
+      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "茅野市長選　現職今井氏、３選出馬表明",
@@ -67,7 +59,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 9,
+      "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "沈鐘伝説の朗読劇５日初上演　岡谷堅香子の会",
@@ -75,11 +67,19 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
+      "number": 9,
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "統合見据え合同花火　岡谷南、岡谷東高",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6887",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "茅野市永明中　ユネスコスクールに認定",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6965",
+      "title": "おいしい水が採れる高原アピール　「蓼科天然水」初出荷",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6983",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
