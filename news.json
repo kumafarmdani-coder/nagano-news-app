@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月6日（日）",
-  "updated_at": "2026-12-06T12:21:30.903020+09:00",
+  "date": "2026年12月7日（月）",
+  "updated_at": "2026-12-07T12:40:14.637265+09:00",
   "articles": [
     {
       "number": 1,
@@ -28,18 +28,18 @@
     },
     {
       "number": 4,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "古田人形芝居、伝統受け継ぐ　箕輪で公演",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6985",
+      "tag": "education",
+      "tag_label": "📚教育",
+      "title": "伊那東小の学童クラブ　民間施設に「第２」計画",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6992",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "来年３月まで週２日休館に　宮田村のこまゆき荘",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6981",
+      "title": "古田人形芝居、伝統受け継ぐ　箕輪で公演",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6985",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -54,32 +54,32 @@
       "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
+      "title": "原村電子版カレンダー公開　役場職員有志が開発",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6995",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 8,
+      "tag": "general",
+      "tag_label": "📰一般",
       "title": "和太鼓「志多ら」茅野へ　１月30日公演",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=6989",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 8,
+      "number": 9,
       "tag": "tourism",
       "tag_label": "🌿観光",
-      "title": "統合見据え合同花火　岡谷南、岡谷東高",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6887",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 9,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "茅野市長選　現職今井氏、３選出馬へ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6952",
+      "title": "山々冬の装い　富士見から望む八ケ岳",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6959",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "高島城ライトアップ　「巡るスワン」ロゴ点灯",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6988",
+      "title": "県議選　現職小池氏が出馬表明",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6994",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
