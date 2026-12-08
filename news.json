@@ -1,13 +1,13 @@
 {
-  "date": "2026年12月7日（月）",
-  "updated_at": "2026-12-07T12:40:14.637265+09:00",
+  "date": "2026年12月8日（火）",
+  "updated_at": "2026-12-08T16:47:24.139795+09:00",
   "articles": [
     {
       "number": 1,
-      "tag": "admin",
-      "tag_label": "🏛行政",
-      "title": "上伊那郡縦断駅伝　箕輪町が４連覇",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6949",
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "資材遅れリニューアルオープン延期　南箕輪の大芝の湯",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6998",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -38,16 +38,16 @@
       "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "古田人形芝居、伝統受け継ぐ　箕輪で公演",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6985",
+      "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6592",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 6,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "２０２８年３月末で運送事業廃止　飯島町唯一のタクシー業社",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6941",
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "諏訪湖イベントひろばの区域指定申請取り下げ",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7000",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -68,18 +68,18 @@
     },
     {
       "number": 9,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "山々冬の装い　富士見から望む八ケ岳",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6959",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "誕生日に会いに来て　アルパカ「ケンタとユキ」２０歳",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7001",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "県議選　現職小池氏が出馬表明",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6994",
+      "title": "リニア開業時期一日も早い公表を　阿部知事が要請",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6999",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
