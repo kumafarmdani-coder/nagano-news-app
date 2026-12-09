@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月8日（火）",
-  "updated_at": "2026-12-08T16:47:24.139795+09:00",
+  "date": "2026年12月9日（水）",
+  "updated_at": "2026-12-09T15:54:02.396680+09:00",
   "articles": [
     {
       "number": 1,
@@ -28,10 +28,10 @@
     },
     {
       "number": 4,
-      "tag": "education",
-      "tag_label": "📚教育",
-      "title": "伊那東小の学童クラブ　民間施設に「第２」計画",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6992",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "上農生がシクラメン販売　県伊那合庁で",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7003",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -46,40 +46,40 @@
       "number": 6,
       "tag": "tourism",
       "tag_label": "🌿観光",
-      "title": "諏訪湖イベントひろばの区域指定申請取り下げ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7000",
+      "title": "諏訪地域９蔵の地酒試飲　岡谷市観光案内所にサーバー",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7007",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "原村電子版カレンダー公開　役場職員有志が開発",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6995",
+      "title": "90年ぶり「海戸の土器」　岡谷美術考古館で公開",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7006",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 8,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "和太鼓「志多ら」茅野へ　１月30日公演",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6989",
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "諏訪湖イベントひろばの区域指定申請取り下げ",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7000",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "誕生日に会いに来て　アルパカ「ケンタとユキ」２０歳",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7001",
+      "title": "仏法紹隆寺のギンナン当たり年　２年ぶり販売",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7005",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "リニア開業時期一日も早い公表を　阿部知事が要請",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6999",
+      "title": "地域探求糧に多様な選択　赤穂総合学科新校説明会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7004",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
