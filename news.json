@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月10日（木）",
-  "updated_at": "2026-12-10T19:33:59.953012+09:00",
+  "date": "2026年12月11日（金）",
+  "updated_at": "2026-12-11T20:38:57.702860+09:00",
   "articles": [
     {
       "number": 1,
@@ -30,12 +30,20 @@
       "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "上農生がシクラメン販売　県伊那合庁で",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7003",
+      "title": "松本、諏訪、上伊那消防連携・協力協　諏理大で合同研修",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7018",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 5,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "飯島町保育園統廃合案　飯島閉園、東部に統合",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7016",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
@@ -43,43 +51,35 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "引きこもりに悩む人支援　原村で体験談を聞く会",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7013",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
       "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "幼児期から英語に力、川岸学園の特徴に　岡谷市",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7011",
+      "title": "諏訪大社、迎春の準備大詰め",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7019",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 8,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "諏訪地域９蔵の地酒試飲　岡谷市観光案内所にサーバー",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7007",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "特区指定が産業にもたらす利点は　茅野でフォーラム",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7017",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "安心安全な御柱祭へ　情報一元化会議が初会合",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7012",
+      "title": "ご利益願い福だるま名入れ　光前寺吉沢名誉住職",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7015",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "年越しそばを自ら手打ちで　高遠町公民館が講座",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7010",
+      "title": "安心安全な御柱祭へ　情報一元化会議が初会合",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7012",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
