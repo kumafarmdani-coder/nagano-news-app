@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月11日（金）",
-  "updated_at": "2026-12-11T20:38:57.702860+09:00",
+  "date": "2026年12月12日（土）",
+  "updated_at": "2026-12-12T20:54:21.908533+09:00",
   "articles": [
     {
       "number": 1,
@@ -30,12 +30,28 @@
       "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
+      "title": "駒ケ根市立博物館　ライチョウ保護の歩み紹介",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7020",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 5,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "駒ケ根市　若者グループの支援へ交付金方針",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7021",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 6,
+      "tag": "general",
+      "tag_label": "📰一般",
       "title": "松本、諏訪、上伊那消防連携・協力協　諏理大で合同研修",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=7018",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 5,
+      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "飯島町保育園統廃合案　飯島閉園、東部に統合",
@@ -43,7 +59,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
+      "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
@@ -51,35 +67,19 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "諏訪大社、迎春の準備大詰め",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7019",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 8,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "特区指定が産業にもたらす利点は　茅野でフォーラム",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7017",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
       "number": 9,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "ご利益願い福だるま名入れ　光前寺吉沢名誉住職",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7015",
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "キッチンカーフェス　Ｘマスマーケット岡谷で開幕",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7024",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "安心安全な御柱祭へ　情報一元化会議が初会合",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7012",
+      "title": "上諏訪駅西口広場　基本計画等検討委が初会合",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7023",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
