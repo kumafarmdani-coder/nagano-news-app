@@ -1,9 +1,17 @@
 {
-  "date": "2026年12月14日（月）",
-  "updated_at": "2026-12-14T19:03:39.671503+09:00",
+  "date": "2026年12月16日（水）",
+  "updated_at": "2026-12-16T01:06:29.915340+09:00",
   "articles": [
     {
       "number": 1,
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "南箕輪のごちそう時間　信大農学部の奥野さんがイベント企画",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7035",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 2,
       "tag": "tourism",
       "tag_label": "🌿観光",
       "title": "華やかな香り、新酒「維者舎」　伊那市横山",
@@ -11,7 +19,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 2,
+      "number": 3,
       "tag": "tourism",
       "tag_label": "🌿観光",
       "title": "陣馬形山駆ける、初のトレラン　中川で大会",
@@ -19,23 +27,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 3,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "資材遅れリニューアルオープン延期　南箕輪の大芝の湯",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6998",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
       "number": 4,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "伊那・塩見岳へ向かう登山道　塩川ルート復興へ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6962",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "春日神社の大絵馬修復　伊那中美術部員20人",
@@ -43,7 +35,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
+      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "駒ケ根市立博物館　ライチョウ保護の歩み紹介",
@@ -51,15 +43,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "駒ケ根市　若者グループの支援へ交付金方針",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7021",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 8,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
@@ -67,19 +51,35 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
+      "number": 7,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "松本、諏訪、上伊那消防連携・協力協　諏理大で合同研修",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7018",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 8,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "飯島町保育園統廃合案　飯島閉園、東部に統合",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7016",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "サポート隊が実技指導　茅野市スケート協",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7031",
+      "title": "諏訪湖結氷しても乗らないで　看板や旗で注意喚起",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7037",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "来年２月本格ｅスポ大会　諏訪圏域初、下諏訪で",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7030",
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "上諏訪温泉２年連続県内トップ　にっぽんの温泉１００選で２４位",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7036",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
