@@ -1,6 +1,6 @@
 {
   "date": "2026年12月16日（水）",
-  "updated_at": "2026-12-16T01:06:29.915340+09:00",
+  "updated_at": "2026-12-16T18:55:01.633501+09:00",
   "articles": [
     {
       "number": 1,
@@ -14,36 +14,28 @@
       "number": 2,
       "tag": "tourism",
       "tag_label": "🌿観光",
-      "title": "華やかな香り、新酒「維者舎」　伊那市横山",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7027",
+      "title": "陣馬形山駆ける、初のトレラン　中川で大会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6950",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 3,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "陣馬形山駆ける、初のトレラン　中川で大会",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6950",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "学習室空き状況スマホで確認　伊那市が実証事業",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7040",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "春日神社の大絵馬修復　伊那中美術部員20人",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7028",
+      "title": "木と触れ合いツリー完成　宮田村西保育園",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7039",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 5,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "駒ケ根市立博物館　ライチョウ保護の歩み紹介",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7020",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
@@ -51,7 +43,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "松本、諏訪、上伊那消防連携・協力協　諏理大で合同研修",
@@ -59,7 +51,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 8,
+      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "飯島町保育園統廃合案　飯島閉園、東部に統合",
@@ -67,19 +59,27 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 9,
+      "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "諏訪湖結氷しても乗らないで　看板や旗で注意喚起",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7037",
+      "title": "諏訪日赤看護専門学校　存続のあり方協議会設置",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7042",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 9,
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "「温か」伝統冬囲い　諏訪市の高島公園",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7041",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "上諏訪温泉２年連続県内トップ　にっぽんの温泉１００選で２４位",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7036",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "カネジョウ経営破綻　破産手続き開始決定",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7043",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
