@@ -1,13 +1,13 @@
 {
-  "date": "2026年12月17日（木）",
-  "updated_at": "2026-12-17T11:37:52.353888+09:00",
+  "date": "2026年12月18日（金）",
+  "updated_at": "2026-12-18T10:36:16.690981+09:00",
   "articles": [
     {
       "number": 1,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "陣馬形山駆ける、初のトレラン　中川で大会",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6950",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "砂防えん堤３基完成　飯島の矢の沢、高遠入沢",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7052",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -30,28 +30,12 @@
       "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "学習室空き状況スマホで確認　伊那市が実証事業",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7040",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 5,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "木と触れ合いツリー完成　宮田村西保育園",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7039",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 6,
-      "tag": "general",
-      "tag_label": "📰一般",
       "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=6592",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
+      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "飯島町保育園統廃合案　飯島閉園、東部に統合",
@@ -59,7 +43,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 8,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "松本、諏訪、上伊那消防連携・協力協　諏理大で合同研修",
@@ -67,7 +51,15 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 9,
+      "number": 7,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "茅野市金沢地区　人のつながり創出へ２団体コラボ企画",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7055",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "諏訪日赤に絵本や図鑑　グレートサンタラン実行委",
@@ -75,11 +67,19 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
+      "number": 9,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "「ゴジラ－０．０」ロケ地ポスター発売　中央印刷",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7054",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "藤森成吉短編集「雲雀」編さん　諏訪の文化探索隊",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7048",
+      "title": "県学生科学賞作品展覧会　八並さん最高賞",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7053",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
