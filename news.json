@@ -1,29 +1,29 @@
 {
-  "date": "2026年12月18日（金）",
-  "updated_at": "2026-12-18T10:36:16.690981+09:00",
+  "date": "2026年12月19日（土）",
+  "updated_at": "2026-12-19T10:28:03.088485+09:00",
   "articles": [
     {
       "number": 1,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "砂防えん堤３基完成　飯島の矢の沢、高遠入沢",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7052",
+      "tag": "tourism",
+      "tag_label": "🌿観光",
+      "title": "華やかな香り、新酒「維者舎」　伊那市横山",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7027",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 2,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "宮田タクシーに福祉車両　村が２台無償貸与",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7046",
+      "title": "毎年２億円以上赤字　基金取り崩し常態化懸念　駒ケ根市",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7059",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 3,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "地域商社「検討不十分」　飯島町議会、修正案を可決",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7045",
+      "title": "砂防えん堤３基完成　飯島の矢の沢、高遠入沢",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7052",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -38,16 +38,16 @@
       "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "飯島町保育園統廃合案　飯島閉園、東部に統合",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7016",
+      "title": "諏訪ナンバー図柄決まる　来年１１月ごろ交付開始",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7061",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "松本、諏訪、上伊那消防連携・協力協　諏理大で合同研修",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7018",
+      "title": "ＡＩとアートで岡谷盛り上げ　来年２月に発表展示会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7060",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -62,24 +62,24 @@
       "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "諏訪日赤に絵本や図鑑　グレートサンタラン実行委",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7049",
+      "title": "農家視点で考えた酒造り　宮島酒店３０年の歩み評価",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7058",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "「ゴジラ－０．０」ロケ地ポスター発売　中央印刷",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7054",
+      "title": "チョイソコかりんちゃん　来年４月から運行時間延長へ",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7057",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "県学生科学賞作品展覧会　八並さん最高賞",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7053",
+      "title": "「ゴジラ－０．０」ロケ地ポスター発売　中央印刷",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7054",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
