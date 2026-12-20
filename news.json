@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月19日（土）",
-  "updated_at": "2026-12-19T10:28:03.088485+09:00",
+  "date": "2026年12月20日（日）",
+  "updated_at": "2026-12-20T10:14:25.173634+09:00",
   "articles": [
     {
       "number": 1,
@@ -14,20 +14,28 @@
       "number": 2,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "毎年２億円以上赤字　基金取り崩し常態化懸念　駒ケ根市",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7059",
+      "title": "にぎわい循環へ　伊那市で「未来ラボ」スタート",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7064",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 3,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "砂防えん堤３基完成　飯島の矢の沢、高遠入沢",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7052",
+      "title": "伊那北高第41回生同窓会　カレンダーを制作",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7063",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 4,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "毎年２億円以上赤字　基金取り崩し常態化懸念　駒ケ根市",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7059",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
@@ -35,7 +43,23 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 5,
+      "number": 6,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "「ＮＩＥ」さらなる可能性は　諏訪で研究会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7066",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 7,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "「美しいまち」プレゼント　下諏訪でＸマスごみひろい",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7065",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "諏訪ナンバー図柄決まる　来年１１月ごろ交付開始",
@@ -43,43 +67,19 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "ＡＩとアートで岡谷盛り上げ　来年２月に発表展示会",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7060",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 7,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "茅野市金沢地区　人のつながり創出へ２団体コラボ企画",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7055",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 8,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "農家視点で考えた酒造り　宮島酒店３０年の歩み評価",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7058",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "チョイソコかりんちゃん　来年４月から運行時間延長へ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7057",
+      "title": "しもすわ未来プロジェクト始動　ＳＮＳテーマに対話",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7067",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "「ゴジラ－０．０」ロケ地ポスター発売　中央印刷",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7054",
+      "title": "農家視点で考えた酒造り　宮島酒店３０年の歩み評価",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7058",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
