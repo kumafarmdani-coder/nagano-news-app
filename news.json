@@ -1,17 +1,25 @@
 {
-  "date": "2026年12月22日（火）",
-  "updated_at": "2026-12-22T12:24:45.742750+09:00",
+  "date": "2026年12月23日（水）",
+  "updated_at": "2026-12-23T11:40:44.460307+09:00",
   "articles": [
     {
       "number": 1,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "想来選手”凱旋”　宮田で山雅サッカー教室",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7069",
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "大芝産アカマツ、伊那新校に　建築工事見学会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7082",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 2,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "春日神社に大絵馬奉納、十二支そろう　伊那中美術部",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7081",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 3,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "新人篠崎氏が出馬表明　県議選伊那市区",
@@ -19,7 +27,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 3,
+      "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "新人岡田氏が出馬表明　県議選上伊那郡区",
@@ -27,7 +35,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 4,
+      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
@@ -35,7 +43,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 5,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "伊那北高第41回生同窓会　カレンダーを制作",
@@ -43,7 +51,15 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
+      "number": 7,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "岡谷駅北口駅前広場　市が再整備計画案示す",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7084",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "原村を一つの宿に　ペンション区再生活性化へ",
@@ -51,7 +67,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
+      "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "交通障害や停電も　諏訪地域に本格的な降雪",
@@ -59,27 +75,11 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 8,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "雪の影響道路や鉄道に　諏訪６市町村に警報、積雪懸念",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7072",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 9,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "年の瀬　福だるま準備　上社ドライブイン",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7079",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "戦略的縮小考える　未来のナガノ創造県民会議",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7073",
+      "title": "ピラタス蓼科待望の初滑り　今季営業スタート",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7085",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
