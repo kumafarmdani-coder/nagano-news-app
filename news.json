@@ -1,9 +1,25 @@
 {
-  "date": "2026年12月23日（水）",
-  "updated_at": "2026-12-23T11:40:44.460307+09:00",
+  "date": "2026年12月24日（木）",
+  "updated_at": "2026-12-24T11:50:18.302843+09:00",
   "articles": [
     {
       "number": 1,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "駒ケ根市ふるさと納税返礼品　ラブクロム”復活”",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7088",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 2,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "県議選駒ケ根市区　新人松崎氏が出馬表明",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7087",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 3,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "大芝産アカマツ、伊那新校に　建築工事見学会",
@@ -11,27 +27,11 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 2,
+      "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "春日神社に大絵馬奉納、十二支そろう　伊那中美術部",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=7081",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 3,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "新人篠崎氏が出馬表明　県議選伊那市区",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7077",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 4,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "新人岡田氏が出馬表明　県議選上伊那郡区",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7076",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -62,24 +62,24 @@
       "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "原村を一つの宿に　ペンション区再生活性化へ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7078",
+      "title": "藤森成吉短編集「雲雀」編さん　諏訪の文化探索隊",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7048",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "交通障害や停電も　諏訪地域に本格的な降雪",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7075",
+      "title": "雪の影響道路や鉄道に　諏訪６市町村に警報、積雪懸念",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7072",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "ピラタス蓼科待望の初滑り　今季営業スタート",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7085",
+      "title": "八ケ岳西麓りんご生産アカデミー　２期生入講式",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7091",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
