@@ -1,29 +1,29 @@
 {
-  "date": "2026年12月25日（金）",
-  "updated_at": "2026-12-25T11:40:47.020380+09:00",
+  "date": "2026年12月26日（土）",
+  "updated_at": "2026-12-26T11:28:46.861371+09:00",
   "articles": [
     {
       "number": 1,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "伊那市、自治会負担を軽減　役割・組織見直し",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7094",
+      "title": "手際よく熟練の技　鏡餅作り最盛期　飯島町",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7103",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 2,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "駒ケ根市ふるさと納税返礼品　ラブクロム”復活”",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7088",
+      "title": "迷惑行為改善ならず　来春から立ち入り禁止　伊那市美篶の六道堤",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7102",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 3,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "県議選駒ケ根市区　新人松崎氏が出馬表明",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7087",
+      "title": "伊那市、自治会負担を軽減　役割・組織見直し",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7094",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -38,12 +38,20 @@
       "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
+      "title": "新人篠崎氏が出馬表明　県議選伊那市区",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7077",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 6,
+      "tag": "general",
+      "tag_label": "📰一般",
       "title": "伊那北高第41回生同窓会　カレンダーを制作",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=7063",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
+      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "30年の歴史に幕　諏訪市公民館本館",
@@ -51,7 +59,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
+      "number": 8,
       "tag": "tourism",
       "tag_label": "🌿観光",
       "title": "２月６日「ものづくりフェア」　岡谷で体験型ＷＳ",
@@ -59,7 +67,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 8,
+      "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "雪の影響道路や鉄道に　諏訪６市町村に警報、積雪懸念",
@@ -67,19 +75,11 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 9,
+      "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "現代アートでだるまに彩り　溝口さん31日から個展",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7097",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 10,
-      "tag": "tourism",
-      "tag_label": "🌿観光",
-      "title": "高遠桜だるまで幸福に　本町実業団",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7093",
+      "title": "金融知識の競い合い　清陵高クイズ研が全国大会へ",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7101",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
