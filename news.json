@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月27日（日）",
-  "updated_at": "2026-12-27T10:44:50.782667+09:00",
+  "date": "2026年12月28日（月）",
+  "updated_at": "2026-12-28T11:15:17.644366+09:00",
   "articles": [
     {
       "number": 1,
@@ -14,12 +14,20 @@
       "number": 2,
       "tag": "general",
       "tag_label": "📰一般",
+      "title": "麦の家を福祉避難所に　中川村が指定、協定結ぶ",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7111",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 3,
+      "tag": "general",
+      "tag_label": "📰一般",
       "title": "海に変化、危機訴え　駒ケ根で武本さん講演",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=7105",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 3,
+      "number": 4,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "手際よく熟練の技　鏡餅作り最盛期　飯島町",
@@ -27,23 +35,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 4,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "迷惑行為改善ならず　来春から立ち入り禁止　伊那市美篶の六道堤",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7102",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
       "number": 5,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6592",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "新人篠崎氏が出馬表明　県議選伊那市区",
@@ -51,15 +43,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "伊那北高第41回生同窓会　カレンダーを制作",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7063",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 8,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "伊那市、自治会負担を軽減　役割・組織見直し",
@@ -67,19 +51,35 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
+      "number": 7,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "迷惑行為改善ならず　来春から立ち入り禁止　伊那市美篶の六道堤",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7102",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 8,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "駒ケ根市ふるさと納税返礼品　ラブクロム”復活”",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7088",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "にぎわうゲレンデ初滑り　富士見パノラマスキー場",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7108",
+      "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6592",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "カンボジアに国立中学校建設　茅野のイマージ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7109",
+      "title": "にぎわうゲレンデ初滑り　富士見パノラマスキー場",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7108",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
