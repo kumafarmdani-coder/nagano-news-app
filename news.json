@@ -1,17 +1,25 @@
 {
-  "date": "2026年12月28日（月）",
-  "updated_at": "2026-12-28T11:15:17.644366+09:00",
+  "date": "2026年12月29日（火）",
+  "updated_at": "2026-12-29T13:17:52.261015+09:00",
   "articles": [
     {
       "number": 1,
       "tag": "tourism",
       "tag_label": "🌿観光",
-      "title": "辰野町長公約「道の駅構想」　候補地荒神山公園に",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7106",
+      "title": "年明け華やかフィナーレ　飯島町の大晦日新春花火",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7119",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 2,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "全国高校駅伝女子３連覇　駒ケ根出身の川上さんと原さんが表敬",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7117",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 3,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "麦の家を福祉避難所に　中川村が指定、協定結ぶ",
@@ -19,39 +27,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 3,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "海に変化、危機訴え　駒ケ根で武本さん講演",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7105",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
       "number": 4,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "手際よく熟練の技　鏡餅作り最盛期　飯島町",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7103",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 5,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "新人篠崎氏が出馬表明　県議選伊那市区",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7077",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 6,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "伊那市、自治会負担を軽減　役割・組織見直し",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7094",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "迷惑行為改善ならず　来春から立ち入り禁止　伊那市美篶の六道堤",
@@ -59,7 +35,23 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 8,
+      "number": 5,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "伊那市、自治会負担を軽減　役割・組織見直し",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7094",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 6,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "新人篠崎氏が出馬表明　県議選伊那市区",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7077",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 7,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "駒ケ根市ふるさと納税返礼品　ラブクロム”復活”",
@@ -67,7 +59,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 9,
+      "number": 8,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
@@ -75,11 +67,19 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
+      "number": 9,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "１年間を清める煤払神事　諏訪大社下社秋宮",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7121",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "にぎわうゲレンデ初滑り　富士見パノラマスキー場",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7108",
+      "title": "自社アピールで地元人材獲得　岡谷で年末企業研究会",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7120",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
