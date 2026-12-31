@@ -1,6 +1,6 @@
 {
-  "date": "2026年12月30日（水）",
-  "updated_at": "2026-12-30T11:52:10.942853+09:00",
+  "date": "2026年12月31日（木）",
+  "updated_at": "2026-12-31T11:52:18.227348+09:00",
   "articles": [
     {
       "number": 1,
@@ -22,20 +22,12 @@
       "number": 3,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "全国高校駅伝女子３連覇　駒ケ根出身の川上さんと原さんが表敬",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7117",
+      "title": "カイコプロジェクトを発信、強化へ　駒ケ根シルクミュージアム",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7130",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 4,
-      "tag": "general",
-      "tag_label": "📰一般",
-      "title": "麦の家を福祉避難所に　中川村が指定、協定結ぶ",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7111",
-      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
-    },
-    {
-      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "迷惑行為改善ならず　来春から立ち入り禁止　伊那市美篶の六道堤",
@@ -43,7 +35,7 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 6,
+      "number": 5,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "伊那市、自治会負担を軽減　役割・組織見直し",
@@ -51,11 +43,19 @@
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
-      "number": 7,
+      "number": 6,
       "tag": "general",
       "tag_label": "📰一般",
       "title": "駒ケ根市ふるさと納税返礼品　ラブクロム”復活”",
       "url": "https://www.nagano-np.co.jp/news/detail.php?id=7088",
+      "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
+    },
+    {
+      "number": 7,
+      "tag": "general",
+      "tag_label": "📰一般",
+      "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6592",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
@@ -70,16 +70,16 @@
       "number": 9,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "ふるさと納税返礼品「ラブクロム」取り下げ　駒ケ根市",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=6592",
+      "title": "新年の準備整う　諏訪大社薙鎌を知る会が門松奉納",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7131",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     },
     {
       "number": 10,
       "tag": "general",
       "tag_label": "📰一般",
-      "title": "巨大な「未」正月飾り今年も　茅野の南信資材",
-      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7127",
+      "title": "耐震化・改修工事進む　下諏訪の旧矢﨑商店",
+      "url": "https://www.nagano-np.co.jp/news/detail.php?id=7129",
       "summary": "長野日報の記事です。タイトルをタップして全文をご覧ください。"
     }
   ]
